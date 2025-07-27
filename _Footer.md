@@ -1,0 +1,1 @@
+Esta wiki é viva: todos são convidados a contribuir, revisar e manter as informações atualizadas.
