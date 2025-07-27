@@ -1,4 +1,4 @@
-# 🔄 Acordo de Versionamento de Branch e Processo
+# 🔄 Versionamento de Branch e Processo
 
 ## 🌿 Estrutura de Branches
 
