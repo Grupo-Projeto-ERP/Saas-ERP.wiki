@@ -1,2 +1,5 @@
 # :memo: Acordo sobre Ferramentas
-Este documento define o idioma que utilizaremos no projeto - Português(Brasil) - seja na documentação, código e demais quesitos e funcionalidades incluídos. Chegou-se nessa conclusão após breve debate entre os membros do projeto, que facilitaria toda sua estruturação e montagem, devido ser um ERP destinado ao mercado brasileiro, inicialmente.
+
+Este documento define o idioma que utilizaremos no projeto - Português(Brasil) - seja na documentação, código e demais quesitos e funcionalidades incluídos. 
+
+Com isso, a estruturação e montagem do projeto, ficaria mais clara por se tratar se um projeto inicialmente voltado para o mercado brasileiro.
